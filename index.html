@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surabhi Mane | Software Engineer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #050505;
+            --text-main: #ffffff;
+            --text-dim: #a1a1a6;
+            --accent: #00f2ff;
+            --glass: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--bg); color: var(--text-main); line-height: 1.8; overflow-x: hidden; scroll-behavior: smooth; }
+
+        /* Navigation - Bold & Sticky */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            padding: 2rem 10%;
+            z-index: 1000;
+            backdrop-filter: blur(25px);
+            background: rgba(5, 5, 5, 0.85);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { font-size: 1.8rem; font-weight: 800; letter-spacing: -1px; }
+        .logo span { color: var(--accent); }
+        
+        .nav-links a { 
+            text-decoration: none; 
+            color: var(--text-main); 
+            margin-left: 3rem; 
+            font-size: 1.2rem; /* Bigger Tab Text */
+            font-weight: 600;
+            transition: 0.3s; 
+        }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero / About Section */
+        .hero { padding: 15rem 10% 8rem; display: flex; align-items: flex-start; gap: 80px; }
+        .hero-content { flex: 1.5; }
+        
+        h1 { font-size: 5.5rem; font-weight: 800; line-height: 1; margin-bottom: 2.5rem; letter-spacing: -2px; }
+        .gradient-text { background: linear-gradient(90deg, #00f2ff, #7000ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .sub-para { font-size: 1.4rem; color: var(--text-dim); margin-bottom: 2rem; max-width: 800px; }
+        .name-highlight { color: var(--text-main); font-weight: 700; border-bottom: 3px solid var(--accent); }
+
+        .photo-space { flex: 1; position: relative; }
+        .img-card { 
+            width: 100%; height: 550px; 
+            background: #111; border-radius: 40px; 
+            border: 1px solid var(--border); overflow: hidden; 
+            box-shadow: 0 30px 60px -12px rgba(0, 242, 255, 0.2);
+        }
+        .img-card img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Professional Sections */
+        .section { padding: 10rem 10%; }
+        .section-title { font-size: 3.5rem; margin-bottom: 5rem; text-align: left; font-weight: 800; }
+
+        /* Bigger Grid Cards */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 40px; }
+        .card { 
+            background: var(--glass); 
+            padding: 4.5rem; 
+            border-radius: 35px; 
+            border: 1px solid var(--border); 
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .card:hover { transform: translateY(-15px); border-color: var(--accent); background: rgba(255,255,255,0.06); }
+        
+        .card i { font-size: 3rem; color: var(--accent); margin-bottom: 2.5rem; display: block; }
+        .card h3 { font-size: 2.2rem; margin-bottom: 1.5rem; font-weight: 700; }
+        .card p { color: var(--text-dim); font-size: 1.2rem; line-height: 1.7; }
+
+        footer { padding: 6rem 10%; text-align: center; border-top: 1px solid var(--border); }
+        .social-icons { margin-top: 3rem; font-size: 2rem; }
+        .social-icons a { color: var(--text-main); margin: 0 1.5rem; transition: 0.3s; }
+        .social-icons a:hover { color: var(--accent); }
+
+        @media (max-width: 1200px) {
+            .hero { flex-direction: column; text-align: center; padding-top: 12rem; }
+            .hero-content { display: flex; flex-direction: column; align-items: center; }
+            h1 { font-size: 4rem; }
+            .grid { grid-template-columns: 1fr; }
+            .photo-space { width: 100%; max-width: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SM<span>.</span></div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#milestones">Milestones</a>
+            <a href="#work">Work</a>
+            <a href="https://www.linkedin.com/in/surabhi-mane/"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </nav>
+
+    <header id="about" class="hero">
+        <div class="hero-content">
+            <h1>Engineering <span class="gradient-text">Scalable Innovation</span>.</h1>
+            <p class="sub-para">
+                My name is <span class="name-highlight">Surabhi Mane</span>, a Computer Engineering student at MIT WPU with a 
+                distinguished academic record including a 92.86% in Diploma and an 8.98 CGPA in my B.Tech journey. 
+                I am a detail-oriented developer focused on building high-performance systems that bridge the gap 
+                between complex backend architecture and seamless user experiences.
+            </p>
+            <p class="sub-para">
+                With expertise in Python, C++, and Flutter, and hands-on experience in Cloud Native development, 
+                I have a proven track record of innovation—ranging from shortlisting in the Top 43 teams of the 
+                Great Indian Startup Challenge to leading social-impact tech projects as a JP Morgan Chase 
+                Code for Good Finalist.
+            </p>
+        </div>
+        <div class="photo-space">
+            <div class="img-card">
+                <img src="surabhicorgi.jpg" alt="Surabhi Mane Professional Portrait">
+            </div>
+        </div>
+    </header>
+
+    <section id="milestones" class="section">
+        <h2 class="section-title">Professional Milestones</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-award"></i>
+                <h3>JP Morgan Code for Good</h3>
+                <p>Recognized as a 2025 Finalist for JP Morgan Chase's prestigious 'Code for Good' hackathon. Worked under high-pressure industry conditions to architect and develop technology solutions for non-profit organizations, focusing on scalability and rapid software deployment.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Indian Startup Challenge</h3>
+                <p>Achieved a spot in the Top 43 teams nationally in the Great Indian Startup Challenge. This milestone involved developing rigorous visualization flowcharts for business logic and pitching university-level models designed for high-growth market entry.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-users"></i>
+                <h3>State Level MUN Winner</h3>
+                <p>Secured the Winner title at the State Level Model United Nations 2024. This achievement highlights my professional capabilities in diplomacy, tactical negotiation, and the ability to lead diverse teams in complex, simulated international environments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="section">
+        <h2 class="section-title">Engineering Works</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h3>Cloud Native Platform</h3>
+                <p>Engineered a robust Collaboration Platform utilizing Amazon Web Services (AWS) infrastructure. This project involved designing distributed systems that allow real-time data synchronization and high availability for developer collaboration environments.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>SafeSprout App</h3>
+                <p>Spearheaded the development of SafeSprout, a comprehensive Women's Safety application for campus environments. Built with Flutter, the app integrates real-time location tracking and emergency response protocols, serving as a flagship final-year diploma project.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-brain"></i>
+                <h3>ML Recommendation System</h3>
+                <p>Developed an intelligent Movie Recommendation System using Python and Machine Learning algorithms. The project focused on processing large datasets to deliver personalized content suggestions based on collaborative filtering and user behavioral analysis.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="font-size: 1.2rem; color: white;">surabhi.mane@mitwpu.edu.in</p>
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/surabhi-mane/"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="mailto:surabhi.mane@mitwpu.edu.in"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p style="margin-top: 2rem; opacity: 0.5;">© 2026 Surabhi Mane. Engineered for Excellence.</p>
+    </footer>
+
+</body>
+</html>
